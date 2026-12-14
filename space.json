@@ -1,0 +1,8 @@
+{
+  "description": "A tool for uploading cycling FIT files, preserving device information and reporting source markers, checking slope and data plausibility, and queueing approved files for upload to iGPSport.",
+  "entry": "client/dist/index.html",
+  "name": "FIT 检查与上传",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "fit-jian-cha-yu-shang-chuan"
+}
